@@ -57,10 +57,6 @@ Settings
 - Shadow settings.
 - Player controls.
 
-Screenshots
-
-Screenshots coming soon!
-
 Platform
 
 - Android
