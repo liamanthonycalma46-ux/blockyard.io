@@ -83,7 +83,7 @@ Blockyard/
 
 Version
 
-Release: v1.0
+Release: v1.6
 
 Disclaimer
 
@@ -92,3 +92,7 @@ Blockyard is an independent project. Third-party technologies and services retai
 ---
 
 Made with creativity. Welcome to Blockyard!
+
+---
+
+WEBSITE: https://blockyardio.vercel.app
